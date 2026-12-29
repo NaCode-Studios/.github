@@ -25,7 +25,7 @@ NaCode Studios is an Italian software house. We build and maintain our own produ
     </td>
     <td>
       <a href="https://nacodestudios.it/en/services/custom-software">Custom software</a><br>
-      Websites, web apps and internal platforms built around the process a company already runs, and integrated with the tools it already uses.
+      Internal tools and management applications built around the process a company already runs and connected to its ERP and CRM. The documented source code is handed over at the end.
     </td>
   </tr>
   <tr>
@@ -37,7 +37,7 @@ NaCode Studios is an Italian software house. We build and maintain our own produ
     </td>
     <td>
       <a href="https://nacodestudios.it/en/services/mobile-apps">Mobile apps</a><br>
-      iOS and Android apps, native or Flutter depending on the goals and the roadmap, with the backend, payments, push notifications and crash monitoring they need.
+      iOS and Android apps in Flutter, or in native code when the project calls for it, with the backend, payments, push notifications and crash monitoring they need.
     </td>
   </tr>
   <tr>
@@ -49,7 +49,7 @@ NaCode Studios is an Italian software house. We build and maintain our own produ
     </td>
     <td>
       <a href="https://nacodestudios.it/en/services/web-ecommerce">Websites and e-commerce</a><br>
-      Corporate sites, landing pages and B2C or B2B stores, with the CMS, checkout, payments, technical SEO and analytics built in the same project.
+      Websites and online stores that load fast and that search engines can read, with texts and offers you can update yourself. Stores take payments through Stripe, or run on Shopify or WooCommerce when those fit better.
     </td>
   </tr>
   <tr>
@@ -61,7 +61,7 @@ NaCode Studios is an Italian software house. We build and maintain our own produ
     </td>
     <td>
       <a href="https://nacodestudios.it/en/services/ai-automation">AI automation and chatbots</a><br>
-      Workflows across email, CRM, support and documents, and chatbots for leads, support and internal knowledge, with guardrails, logging and a human handoff.
+      Assistants that answer from a company's own documents, and workflows across email, CRM and helpdesk. When they are unsure they stop and ask a person, and the models can run locally.
     </td>
   </tr>
   <tr>
@@ -73,7 +73,7 @@ NaCode Studios is an Italian software house. We build and maintain our own produ
     </td>
     <td>
       <a href="https://nacodestudios.it/en/services/cloud-platforms">Internal platforms and cloud software</a><br>
-      Back offices, multi-role platforms and dashboards wired to the data and the systems a team already uses.
+      Multi-user platforms where each role sees and does only what its permissions allow, with company sign-on, approval rules and a log of who changed what.
     </td>
   </tr>
 </table>
@@ -98,21 +98,27 @@ Analysis comes before code. The quote, the roadmap and the contract are agreed u
   </tr>
 </table>
 
-## Products and open source
+## Products
 
 We build and maintain our own products:
 
-- [Metis](https://nacodestudios.it/en/project/metis), a software effort estimation engine that returns a median estimate and a calibrated 90% confidence interval
-- [TrueUp](https://nacodestudios.it/en/project/trueup), a GitHub App that reports what a pull request makes possible and what it reimplements
+- [Metis](https://nacodestudios.it/en/project/metis), an estimation engine for software studios and teams. It draws the work items from the client's specification, estimates the hours with the risk of overrunning, and writes the offer as a PDF.
+- [Mercury Hub](https://nacodestudios.it/en/project/mercury), work management for teams: projects, deadlines, goals and a portal where clients approve deliverables. Each person can use it in English or Italian.
+- [Sunspot](https://nacodestudios.it/en/project/sunspot), a platform for Italian beach clubs. Guests book their spot on the map and order from the sunbed, and the payments go straight to the club.
+- [Meetwing](https://nacodestudios.it/en/project/meetwing), an assistant for work calls on the Mac. It writes the transcript, the report and the tasks without joining the call, and the audio stays on the computer.
 
-We also co-founded [SpaceClub](https://spaceclub.it) and lead its development. It is a nightlife platform for guests, promoters and venues: events, digital tickets, table booking and QR entry in one app. What we did is in the [case study](https://nacodestudios.it/en/project/spaceclub).
+Sunspot and Meetwing are still in development. You can [ask for a demo](https://nacodestudios.it/en/contact) of any of the four.
 
-The libraries are open source and Apache-2.0 licensed:
+We also co-founded [SpaceClub](https://spaceclub.it) and lead its development. It is a ticketing platform for nightclubs and events, in production since 2023 on iOS, Android and the web. Venues sell tickets with the Italian SIAE fiscal seal, guest list places and tables from one place, and the staff scan a QR code at the door. What we did is in the [case study](https://nacodestudios.it/en/project/spaceclub).
 
-- [Kdrant](https://github.com/NaCode-Studios/Kdrant), a Kotlin client for the Qdrant vector database
-- [Kmemo](https://github.com/NaCode-Studios/Kmemo), a semantic cache for LLM calls
-- [Fluttorch](https://github.com/NaCode-Studios/Fluttorch), a toolchain from PyTorch to Flutter
-- [Flutwire](https://github.com/NaCode-Studios/Flutwire), a network inspector for Flutter
+## Open source
+
+The libraries are Apache-2.0 licensed and published on Maven Central or pub.dev:
+
+- [Kdrant](https://github.com/NaCode-Studios/Kdrant), a coroutine-first Kotlin client for the Qdrant vector database, for server, Android, iOS and desktop
+- [Kmemo](https://github.com/NaCode-Studios/Kmemo), a semantic cache for LLM calls that compares the two prompts as text before it reuses an answer
+- [Flutwire](https://github.com/NaCode-Studios/Flutwire), a network inspector for Flutter that opens from the phone's notification shade
+- [Fluttorch](https://github.com/NaCode-Studios/Fluttorch), a toolchain from PyTorch to Flutter that fails the build when the model's numbers drift
 
 [metis-benchmark](https://github.com/NaCode-Studios/metis-benchmark), a pre-registered blind test of software effort estimation on nine open datasets, is MIT licensed. If these save you time, you can [sponsor the work](https://github.com/sponsors/NaCode-Studios).
 
