@@ -118,7 +118,6 @@ The libraries are Apache-2.0 licensed and published on Maven Central or pub.dev:
 - [Kdrant](https://github.com/NaCode-Studios/Kdrant), a coroutine-first Kotlin client for the Qdrant vector database, for server, Android, iOS and desktop
 - [Kmemo](https://github.com/NaCode-Studios/Kmemo), a semantic cache for LLM calls that compares the two prompts as text before it reuses an answer
 - [Flutwire](https://github.com/NaCode-Studios/Flutwire), a network inspector for Flutter that opens from the phone's notification shade
-- [Fluttorch](https://github.com/NaCode-Studios/Fluttorch), a toolchain from PyTorch to Flutter that fails the build when the model's numbers drift
 
 [metis-benchmark](https://github.com/NaCode-Studios/metis-benchmark), a pre-registered blind test of software effort estimation on nine open datasets, is MIT licensed. If these save you time, you can [sponsor the work](https://github.com/sponsors/NaCode-Studios).
 
