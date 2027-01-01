@@ -105,9 +105,10 @@ We build and maintain our own products:
 - [Metis](https://nacodestudios.it/en/project/metis), an estimation engine for software studios and teams. It draws the work items from the client's specification, estimates the hours with the risk of overrunning, and writes the offer as a PDF.
 - [Mercury Hub](https://nacodestudios.it/en/project/mercury), work management for teams: projects, deadlines, goals and a portal where clients approve deliverables. Each person can use it in English or Italian.
 - [Sunspot](https://nacodestudios.it/en/project/sunspot), a platform for Italian beach clubs. Guests book their spot on the map and order from the sunbed, and the payments go straight to the club.
-- [Meetwing](https://nacodestudios.it/en/project/meetwing), an assistant for work calls on the Mac. It writes the transcript, the report and the tasks without joining the call, and the audio stays on the computer.
+- [Meetwing](https://nacodestudios.it/en/project/meetwing), an assistant for work calls on macOS, Windows and Linux. It writes the transcript, the report and the tasks without joining the call, and the audio stays on the computer.
+- [Learn AI](https://nacodestudios.it/en/project/learn-ai), an app for iPhone and Android that teaches computer science. You choose what to learn, and it writes you a short course at your level. The questions you get wrong come back over the next few days.
 
-Sunspot and Meetwing are still in development. You can [ask for a demo](https://nacodestudios.it/en/contact) of any of the four.
+You can [ask for a demo](https://nacodestudios.it/en/contact) of any of the five.
 
 We also co-founded [SpaceClub](https://spaceclub.it) and lead its development. It is a ticketing platform for nightclubs and events, in production since 2023 on iOS, Android and the web. Venues sell tickets with the Italian SIAE fiscal seal, guest list places and tables from one place, and the staff scan a QR code at the door. What we did is in the [case study](https://nacodestudios.it/en/project/spaceclub).
 
